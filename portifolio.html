@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="botoes">
+        <button onclick="AlternarFundo()">Mudar Cor</button>
+    </div>
+    <header>
+        <h1>Christopher Andrade</h1>
+        <p>Desenvolvedor Web |Tecnico IoT</p>
+    </header>
+    <section>
+        <h2>Sobre Mim</h2>
+        <p>Sou um desenvolvedor de sites e aplicações funcionais e criativas.</p>
+    </section>
+
+<div class="botoes">
+    <button onclick="AlternarContato()">Mostrar/Ocultar Contato</button>
+</div>
+    <section id="Contato">
+        <h2>Contato</h2>
+        <p>Email: cgchrisgames@email.com</p>
+        <p>Zap: (51) 98050-1406</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Christopher Andrade - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        function AlternarContato(){
+            let Contato = document.getElementById("Contato")
+        Contato.classList.toggle("escondido")
+        }
+function AlternarFundo(){
+    document.body.classList.toggle("escuro")
+}
+    </script>
+</body>
+</html>
